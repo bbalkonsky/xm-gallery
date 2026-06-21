@@ -1,0 +1,26 @@
+<mat-card
+  class="photo-card"
+  (click)="activate()"
+  (keydown.enter)="activate()"
+  (keydown.space)="$event.preventDefault(); activate()"
+  tabindex="0"
+  role="button"
+  [attr.aria-pressed]="isFavorite()"
+  [attr.aria-label]="isFavorite() ? 'Remove photo from favorites' : 'Add photo to favorites'"
+>
+  <img
+    class="photo-card-img"
+    [src]="photo().url"
+    [alt]="'Photo ' + photo().id"
+    loading="lazy"
+  />
+
+  @if (isFavorite()) {
+    <span
+      class="photo-card-badge"
+      aria-hidden="true"
+    >
+      <mat-icon>favorite</mat-icon>
+    </span>
+  }
+</mat-card>

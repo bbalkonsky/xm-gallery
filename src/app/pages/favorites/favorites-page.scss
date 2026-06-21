@@ -1,0 +1,11 @@
+.favorites {
+  display: block;
+  padding: 24px;
+
+  .favorites-empty {
+    text-align: center;
+    margin-top: 48px;
+    color: var(--mat-sys-on-surface-variant);
+    font: var(--mat-sys-body-large);
+  }
+}

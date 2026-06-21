@@ -1,0 +1,20 @@
+<section class="photos">
+  @if (photos().length > 0) {
+    <app-photo-grid
+      [photos]="photos()"
+      [favoriteIds]="favoriteIds()"
+      (pickPhoto)="onPick($event)"
+    />
+  }
+
+  @if (isLoading()) {
+    <app-loader />
+  }
+
+  <div
+    class="photos-loding-trigger"
+    appInfiniteScroll
+    [disabled]="isLoading()"
+    (scrolled)="loadMore()"
+  ></div>
+</section>

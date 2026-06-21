@@ -1,0 +1,13 @@
+<section class="favorites">
+  @if (photos().length > 0) {
+    <app-photo-grid
+      [photos]="photos()"
+      [favoriteIds]="favoriteIds()"
+      (pickPhoto)="openPhoto($event)"
+    />
+  } @else {
+    <p class="favorites-empty">
+      No favorites yet ¯\_(ツ)_/¯
+    </p>
+  }
+</section>

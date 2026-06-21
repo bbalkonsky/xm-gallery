@@ -1,0 +1,10 @@
+<section class="photo-detail">
+  <img class="photo-detail-img" [src]="photo().fullSizeUrl" [alt]="'Photo ' + photo().id" />
+
+  <div>
+    <button mat-flat-button (click)="removeFromFavorites()">
+      <mat-icon>delete</mat-icon>
+      Remove from favorites
+    </button>
+  </div>
+</section>

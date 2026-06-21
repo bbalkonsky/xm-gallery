@@ -1,0 +1,25 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--mat-sys-primary);
+  padding: 8px;
+
+  .header-nav {
+    display: flex;
+    gap: 8px;
+  }
+
+  .header-link {
+    color: var(--mat-sys-background);
+    font-weight: lighter;
+
+    &.active {
+      font-weight: 700;
+    }
+  }
+}
